@@ -2,7 +2,7 @@
 
 # Hi, I'm Abdullah Faryad 👋
 
-## Software Engineer | Python, Django, FastAPI, Laravel, React, AI, Docker & CI/CD
+### Software Engineer | Python, Django, FastAPI, Laravel, React, AI, Docker & CI/CD
 
 I build reliable web applications, backend systems, REST APIs, AI-powered solutions, and production-ready software.
 
@@ -24,31 +24,30 @@ I believe good software should be easy to understand, test, deploy, maintain, an
 
 I am continuously improving my skills in system design, microservices architecture, cloud infrastructure, Kubernetes, Terraform, Infrastructure as Code, automated CI/CD workflows, application monitoring, Prometheus, Grafana, production security, scalable AI architecture, and local Large Language Model deployment.
 
-I am currently open to Software Engineering, Backend Engineering, Full-Stack Development, Python Development, Laravel Development, DevOps Engineering, Cloud Engineering, and AI Engineering opportunities. I am especially interested in working on reliable software products, backend systems, APIs, production applications, cloud deployments, and AI-powered solutions.
-
 ---
 
 ## Core Competencies
 
-**Languages:** Python, PHP, JavaScript, TypeScript, SQL, HTML, CSS
-**Backend Frameworks:** Django, FastAPI, Flask, Laravel, Node.js, Express.js
-**Frontend Technologies:** React.js, Next.js, Tailwind CSS, Bootstrap
-**Databases:** MySQL, PostgreSQL, MongoDB, SQLite, SQLAlchemy, pgvector
-**AI & LLM Technologies:** Large Language Models, Ollama, OpenAI, OpenAI APIs, Prompt Engineering, Function Calling
-**Voice AI Technologies:** OpenAI Whisper, Speech-to-Text, Kokoro TTS, Text-to-Speech, Voice AI Pipelines
-**Generative AI:** Retrieval-Augmented Generation, Vector Embeddings, Semantic Search, Document Processing, AI Agents
-**DevOps Technologies:** Docker, Docker Compose, Linux, GitHub Actions, CI/CD, Nginx, Apache
-**Cloud & Hosting:** AWS, DigitalOcean, Vercel, Render, Railway, GoDaddy, cPanel
-**Version Control:** Git, GitHub, GitLab, Bitbucket
-**API Development:** RESTful APIs, Third-party Integrations, Webhooks, Authentication, Swagger, Postman
+**Languages:** Python, PHP, JavaScript, TypeScript, SQL, HTML, CSS<br>
+**Backend Frameworks:** Django, FastAPI, Flask, Laravel, Node.js, Express.js<br>
+**Frontend Technologies:** React.js, Next.js, Tailwind CSS, Bootstrap<br>
+**Databases:** MySQL, PostgreSQL, MongoDB, SQLite, SQLAlchemy, pgvector<br>
+**AI & LLM Technologies:** Large Language Models, Ollama, OpenAI, OpenAI APIs, Prompt Engineering, Function Calling<br>
+**Voice AI Technologies:** OpenAI Whisper, Speech-to-Text, Kokoro TTS, Text-to-Speech, Voice AI Pipelines<br>
+**Generative AI:** Retrieval-Augmented Generation, Vector Embeddings, Semantic Search, Document Processing, AI Agents<br>
+**DevOps Technologies:** Docker, Docker Compose, Linux, GitHub Actions, CI/CD, Nginx, Apache<br>
+**Cloud & Hosting:** AWS, DigitalOcean, Vercel, Render, Railway, GoDaddy, cPanel<br>
+**Version Control:** Git, GitHub, GitLab, Bitbucket<br>
+**API Development:** RESTful APIs, Third-party Integrations, Webhooks, Authentication, Swagger, Postman<br>
 **Development Tools:** Visual Studio Code, Jira, Slack, Postman, Swagger, GitHub Projects
 
 ---
 
 ## Contact Information
 
-**Email:** [abduldeveloper945@gmail.com](mailto:abduldeveloper945@gmail.com)
+📧 **Email:** [abduldeveloper945@gmail.com](mailto:abduldeveloper945@gmail.com)<br>
+🔗 **LinkedIn:** [linkedin.com/in/abdullahfaryad-ai-engineer](https://www.linkedin.com/in/abdullahfaryad-ai-engineer)
 
-**LinkedIn:** [linkedin.com/in/abdullahfaryad-ai-engineer](https://www.linkedin.com/in/abdullahfaryad-ai-engineer)
+---
 
 Thank you for visiting my GitHub profile. Feel free to connect with me regarding software engineering opportunities, technical collaboration, or software projects.
